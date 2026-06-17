@@ -1,9 +1,15 @@
+
+/* 
+   Student Name: Vrushil Panchal
+   Student ID: 200628377
+*/
 /* General Reset & Typography */
 * {
   margin: 0;
   padding: 0;
-  /* 1. Set box-sizing so padding and border are included in element size (1 mark) */
+  box-sizing: border-box;
 }
+
 
 html {
   font-size: 62.5%; /* Simplifies rem-based sizing */
