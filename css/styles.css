@@ -51,20 +51,26 @@ nav ul li a:hover {
 
 /* Hero Section */
 .hero {
-  /* 5. Add and center a background image (2 marks) */
+  background-image: url("image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: white;
   text-align: center;
-  padding: 6rem 2rem;
+  padding: 8rem 2rem;
 }
 
 .hero h1 {
-  /* 6. Set font size equal to 25px using rem units (1 mark) */
+  font-size: 2.5rem;
   font-weight: 700;
 }
 
 .hero p {
   margin-top: 1rem;
-  /* 7. Set font size equal to 20px using rem units (1 mark) */
+  font-size: 2rem;
+  background-color: rgba(0, 0, 0, 0.35);
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
 }
 
 /* Section Base */
