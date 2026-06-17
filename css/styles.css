@@ -84,22 +84,26 @@ section {
 #services h2 {
   font-size: 3.2rem;
   margin-bottom: 2rem;
-  /* 8. Make text uppercase (1 mark) */
+  text-transform: uppercase;
   color: #1f2937;
 }
 
 .card {
-  background: #f9f9f9;
-  padding: 2rem;
+  position: relative;
+  background: #eef2f5;
+  padding: 3rem 2rem;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-align: center;
 }
 
 .badge {
-  /* 9. Position the badge over the top-right corner of the card (4 marks) */
-  background: #e63946;
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: #8d99ae;
   color: white;
-  padding: 0.25rem 0.75rem;
+  padding: 0.5rem 1.2rem;
   border-radius: 999px;
   font-size: 1.2rem;
   font-weight: bold;
